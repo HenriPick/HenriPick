@@ -1,4 +1,5 @@
 ## Hi there 👋
+Im a Student, im currently learning Python & Version Control in VS Code
 
 <!--
 **HenriPick/HenriPick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
